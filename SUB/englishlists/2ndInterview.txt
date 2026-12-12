@@ -1,3 +1,6 @@
+現在分詞句は修飾する名詞の後ろに置く                    industries requiring daily service
+行動の目的を表す場合は forより　to 不定詞が自然　　　　　　　　to reduce living costs and protect
+価格を表す場合は、前置詞 at を使用                   sell food at lower prices
 cause の後に直接 to 不定詞を接続することはできない        cause to decreaseはdecreaseになる。
 train someone in ～（～について人を訓練する）           train teachers in using new technology
 この場合、in の後ろには名詞または動名詞（～ing）が来ます。
@@ -5,6 +8,7 @@ train someone to do ～（人に～する訓練をする）           train teac
 train for ～（～に備えて訓練する）                       train for a marathon
 wantの後にはforは使わない　　　　　　　　　　　　　　　　　　　　　　　　　　　students want offline lessons to maintain
 offer students to ～は、通常は使えません offer + 人 + 物     The school offered students scholarships.
+offer + 人ではない + toは可能　　　　　　　　　　　　　　　　　　　　　　　　　　offers students opportunities to study
 whether + to 不定詞で「～するかどうか」を表す   whether to adopt it or not
 more と less は併用できない。また、所要時間を表す前置詞 in が必要  in less time
 can better manage their family responsibilities   improveよりbetter manageがふさわしい。
@@ -16,7 +20,7 @@ instead of の後ろには、名詞または動名詞（-ing形）が続く   in
 asが何々としてで使用される場合　as ＋ 主語 ＋ 動詞    as it is flexible
 support ＋ 人 ＋ in ～ing：人が～することを支援する     support children in managing
 due to ＋ 名詞・動名詞：原因・理由      due to a lack of motivation
-applicable to ～で「～に適用できる」    applicable to some businesses
+be applicable to ～で「～に適用できる」    the system is applicable to some businesses
 require ＋ 物 ＋ from ＋ 人         require more concentration from employees
 require ＋ 人 ＋ to不定詞	   require employees to concentrate more
 provide + 人 + with + 物            provide teachers with training
